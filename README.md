@@ -1,8 +1,8 @@
 # André Lucas
 
-**Desenvolvimento web e mobile · Produtos digitais · Música**
+**Desenvolvedor Java júnior · Full stack · Web e mobile**
 
-Sou o [@lucasouzadev](https://github.com/lucasouzadev). Desenvolvo aplicações web, apps mobile e ferramentas que conectam tecnologia ao cotidiano. Meu interesse por programação e produção musical também aparece nos produtos que construo.
+Sou o [@lucasouzadev](https://github.com/lucasouzadev). Estudo Full Stack Java na EBAC e construo aplicações web, apps mobile e APIs que ligam tecnologia ao cotidiano: coleções, música, vídeo e serviços locais. Gosto de cuidar do produto inteiro, da ideia à tela e ao servidor.
 
 Este perfil reúne meus projetos públicos, uma apresentação dos produtos com código privado e os estudos que fazem parte da minha trajetória.
 
@@ -10,43 +10,77 @@ Este perfil reúne meus projetos públicos, uma apresentação dos produtos com 
 
 ---
 
+## Java em destaque
+
+### minha-bancada-api
+
+API REST para quem coleciona cartas Pokémon: guarda a coleção, organiza os decks em caixas e busca o preço de cada carta todo dia, montando o histórico de valor da coleção.
+
+**Tecnologias:** Java 21, Spring Boot (Web MVC, Data JPA, Validation), PostgreSQL, Flyway, OpenAPI, Docker e GitHub Actions. Testes com JUnit 5, Mockito, MockMvc e PostgreSQL embutido. **Código público.**
+
+[Explorar a API](https://github.com/lucasouzadev/minha-bancada-api) · [Front 3D (minha_bancada)](https://github.com/lucasouzadev/minha_bancada)
+
+---
+
 ## Produtos em destaque
 
 ### Dialetto
 
-Armazenamento, versionamento e compartilhamento de músicas em desenvolvimento. Um espaço para organizar projetos de áudio e acompanhar suas versões, com experiência web e mobile.
+Armazenamento, versionamento e compartilhamento de músicas. Um espaço para organizar projetos de áudio e acompanhar suas versões, com experiência web e mobile.
 
-**Tecnologias:** React, TypeScript, Capacitor e Go. **Código atual privado.**
+**Tecnologias:** React, TypeScript, Supabase, Capacitor e Java (Android). **Código privado.**
 
 [dialetto.club](https://dialetto.club) · [Base pública (fork)](https://github.com/lucasouzadev/vault-dialetto) · [Builds e testes](https://github.com/lucasouzadev/dialetto-builds)
 
+### octa
+
+Biblioteca de vídeos montada só com links: YouTube, Shorts, Reels, TikTok e vídeos diretos. Nada é enviado nem baixado; cada vídeo vive enquanto o link vive. Instalável como PWA.
+
+**Tecnologias:** Go, SvelteKit, TypeScript, Playwright e GitHub Actions. **Código público.**
+
+[Explorar o projeto](https://github.com/lucasouzadev/octa)
+
+### Ajudaê
+
+Marketplace de logística urbana que conecta clientes e prestadores para mudanças, fretes e entregas. Reúne o aplicativo e um painel administrativo web em um monorepo.
+
+**Tecnologias:** React Native, Expo, TypeScript, React, Tailwind CSS e Supabase. **Código público.**
+
+[Explorar o projeto](https://github.com/lucasouzadev/ajudae_app)
+
 ### Monologue
 
-Aplicativo de notas em formato de conversa: um lugar para registrar pensamentos, continuar ideias e reencontrar o que foi escrito. A proposta parte de uma experiência mobile com armazenamento local.
+Aplicativo de notas em formato de conversa: um lugar para registrar pensamentos, continuar ideias e reencontrar o que foi escrito.
 
 **Tecnologias:** React Native, Expo, TypeScript e SQLite. **Código privado.**
 
 [monologo.club](https://monologo.club) · [Builds e testes](https://github.com/lucasouzadev/monologue-builds)
 
-### Ajudaê
+### Sonata
 
-Marketplace de logística urbana que conecta clientes e prestadores para mudanças, fretes e entregas. O projeto reúne o aplicativo e ferramentas de operação em um monorepo.
+Afinador de instrumentos com gravação, para acompanhar a evolução de quem toca.
 
-**Tecnologias:** React Native, Expo, TypeScript e Supabase. **Código público.**
+**Tecnologias:** TypeScript, Capacitor e plugins nativos. **Código privado, em desenvolvimento.**
 
-[Explorar o projeto](https://github.com/lucasouzadev/ajudae_app)
+### suuvi
 
-### ucorvo&ulobo
+App de coleções que transforma objetos fotografados (moedas, pedras, cristais, cartas) em peças digitais em 3D.
 
-Aplicativo para clubes de leitura e escrita, com comunidade, conversas e recursos para aproximar leitores e autores. O projeto também inclui um CRM web.
+**Tecnologias:** Kotlin (Android) e Swift (iOS). **Código público, em reformulação.**
 
-**Tecnologias:** React Native, Expo, React, TypeScript e Supabase. **Código privado.**
+[Explorar o projeto](https://github.com/lucasouzadev/suuvi)
 
-### TeamForge
+### Agent Kit
 
-Workspace colaborativo para pequenos times, com organização visual de ideias, tarefas e arquivos de projeto. Inclui integrações com Google Calendar e Google Drive.
+Kit de skills e regras para agentes de programação (Claude Code, Codex, Cursor): uma trilha de trabalho com aprovação, testes e acompanhamento de CI, que uso nos meus próprios projetos.
 
-**Tecnologias:** Next.js, TypeScript, Tailwind CSS e Supabase. **Código privado.**
+**Tecnologias:** Python, hooks e Agent Skills. **Código público.**
+
+[Explorar o projeto](https://github.com/lucasouzadev/agent-kit-skill)
+
+### ucorvo&ulobo e TeamForge
+
+Um app para clubes de leitura e escrita, com comunidade e CRM web (React Native, Expo, React e Supabase), e um workspace colaborativo para pequenos times com integrações do Google Calendar e do Google Drive (Next.js, Tailwind CSS e Supabase). **Código privado.**
 
 ---
 
@@ -54,6 +88,7 @@ Workspace colaborativo para pequenos times, com organização visual de ideias, 
 
 | Projeto | Proposta | Código |
 | --- | --- | --- |
+| **Minha bancada** | Mostruário 3D de caixas de deck, com coleção compartilhável por link. | [minha_bancada](https://github.com/lucasouzadev/minha_bancada) |
 | **Fynger** | Plataforma social em PHP, com páginas web, APIs e recursos de comunidade. | [fynger_api](https://github.com/lucasouzadev/fynger_api) |
 | **GitClone** | Plataforma social inspirada no GitHub, com perfis, repositórios e interação entre desenvolvedores. | [Git_Clone](https://github.com/lucasouzadev/Git_Clone) |
 | **Delivery Y2K** | Interface de delivery com catálogo, carrinho e fluxo de pedido, usando dados de exemplo. | [AplicativoDeDelivery](https://github.com/lucasouzadev/AplicativoDeDelivery) |
@@ -66,8 +101,8 @@ Workspace colaborativo para pequenos times, com organização visual de ideias, 
 
 Além do código dos produtos, mantenho repositórios públicos dedicados à criação de builds, atualizações e testes mobile:
 
-- [**dialetto-builds**](https://github.com/lucasouzadev/dialetto-builds) — workflows e testes do Dialetto para Android e iOS.
-- [**monologue-builds**](https://github.com/lucasouzadev/monologue-builds) — builds nativos, atualizações OTA e testes de interface do Monologue.
+- [**dialetto-builds**](https://github.com/lucasouzadev/dialetto-builds): workflows e testes do Dialetto para Android e iOS.
+- [**monologue-builds**](https://github.com/lucasouzadev/monologue-builds): builds nativos, atualizações OTA e testes de interface do Monologue.
 
 ## Estudos e experimentos
 
@@ -75,6 +110,7 @@ Minha base inclui exercícios da EBAC e projetos de prática em linguagens, inte
 
 | Tema | Projetos |
 | --- | --- |
+| Exercícios da EBAC | [Exercícios de front-end](https://github.com/lucasouzadev/ebac-exercicios) · [Trabalhos por tarefa](https://github.com/lucasouzadev/trabalhos-ebac) |
 | Vue e React | [Calculadora aritmética](https://github.com/lucasouzadev/trabalhos-ebac/tree/exercicio-01-vue-calculadora) · [Calculadora de IMC](https://github.com/lucasouzadev/trabalhos-ebac/tree/exercicio-02-react-imc) |
 | Estado e componentes | [Redux Toolkit e RTK Query](https://github.com/lucasouzadev/ebac_sports) · [Styled Components](https://github.com/lucasouzadev/base_exercicio_css_in_js) |
 | JavaScript e TypeScript | [ES6](https://github.com/lucasouzadev/exercicio_es6) · [TypeScript](https://github.com/lucasouzadev/exercicio_ts) · [Orientação a objetos](https://github.com/lucasouzadev/orienta-o-a-objetos) |
@@ -88,11 +124,12 @@ Minha base inclui exercícios da EBAC e projetos de prática em linguagens, inte
 
 ## Tecnologias presentes nos meus projetos
 
-- **Web:** JavaScript, TypeScript, React, Next.js, Vue, HTML e CSS.
-- **Mobile:** React Native, Expo e Capacitor.
-- **Backend e dados:** PHP, Go, MySQL, SQLite e Supabase.
+- **Back-end:** Java, Spring Boot, Go, PHP e APIs REST com OpenAPI.
+- **Dados:** PostgreSQL, Flyway, MySQL, SQLite e Supabase.
+- **Web:** TypeScript, JavaScript, React, Next.js, SvelteKit, Vue, HTML e CSS.
+- **Mobile:** React Native, Expo, Capacitor, Kotlin e Swift.
 - **Estilos e estado:** Tailwind CSS, Sass, Styled Components e Redux Toolkit.
-- **Entrega e testes:** Git, GitHub Actions, EAS, Maestro, Jest e Vitest.
+- **Testes, entrega e infraestrutura:** JUnit 5, Mockito, Playwright, Vitest, Jest, Maestro, Docker, GitHub Actions, EAS, Render e Vercel.
 
 ## Vamos conversar?
 
